@@ -1,6 +1,7 @@
 # Module 4: Authentication Methods & Security
 
 ## Overview
+
 This module explored authentication methods and security configurations in Microsoft Entra ID for the fictional Northstar Technologies environment.
 
 The goal was to understand how organizations configure authentication options and manage temporary access credentials.
@@ -9,14 +10,14 @@ The goal was to understand how organizations configure authentication options an
 
 Reviewed the following authentication methods:
 
-| Authentication Method | Status |
-|---|---|
-| Microsoft Authenticator | Enabled |
-| SMS | Disabled |
-| Voice Call | Disabled |
-| Email OTP | Enabled |
-| FIDO2 | Enabled |
-| Temporary Access Pass | Enabled |
+| Authentication Method   | Status   |
+| ----------------------- | -------- |
+| Microsoft Authenticator | Enabled  |
+| SMS                     | Disabled |
+| Voice Call              | Disabled |
+| Email OTP               | Enabled  |
+| FIDO2                   | Enabled  |
+| Temporary Access Pass   | Enabled  |
 
 **Microsoft Authenticator authentication mode:** Microsoft-managed.
 
@@ -36,14 +37,14 @@ Note: The profile was created. User registration and authentication using this p
 
 Reviewed and configured the Temporary Access Pass policy.
 
-| Setting | Configuration |
-|---|---|
-| Policy status | Enabled |
-| Minimum lifetime | 1 hour |
-| Maximum lifetime | 8 hours |
-| Default lifetime | 1 hour |
-| One-time use | Disabled |
-| Passcode length | 8 characters |
+| Setting          | Configuration |
+| ---------------- | ------------- |
+| Policy status    | Enabled       |
+| Minimum lifetime | 1 hour        |
+| Maximum lifetime | 8 hours       |
+| Default lifetime | 1 hour        |
+| One-time use     | Disabled      |
+| Passcode length  | 8 characters  |
 
 A Temporary Access Pass provides users with temporary access to help them register authentication methods or recover access to their accounts.
 
@@ -63,10 +64,10 @@ Conditional Access policy creation was unavailable in this tenant. The lab scope
 
 Add screenshots showing:
 
-- [ ] Authentication methods overview
-- [ ] Microsoft Authenticator settings
-- [ ] FIDO2 passkey profile
-- [ ] Temporary Access Pass settings
+- [x] Authentication methods overview
+- [x] Microsoft Authenticator settings
+- [x] FIDO2 passkey profile
+- [x] Temporary Access Pass settings
 
 ## 7. Skills Demonstrated
 
