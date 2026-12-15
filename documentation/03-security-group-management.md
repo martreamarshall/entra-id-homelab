@@ -17,7 +17,7 @@ The lab uses a fictional organization, Northstar Technologies, with four departm
 ## Environment
 
 - **Platform:** Microsoft Entra ID
-- **Portal:** https://entra.microsoft.com/
+- **Portal:** [https://entra.microsoft.com/](https://entra.microsoft.com/)
 - **Group Type:** Security
 - **Membership Type:** Assigned
 - **Organization:** Northstar Technologies (fictional)
@@ -26,12 +26,12 @@ The lab uses a fictional organization, Northstar Technologies, with four departm
 
 The following security groups are planned for this lab:
 
-| Group Name | Department | Assigned Users |
-|---|---|---|
-| SG-HR | Human Resources | Sarah Johnson, Amanda Clark |
-| SG-IT | Information Technology | Michael Brown, James Miller |
-| SG-Finance | Finance | Jessica Davis, Robert Lewis |
-| SG-Sales | Sales | David Wilson, Emily Taylor |
+| Group Name | Department             | Assigned Users              |
+| ---------- | ---------------------- | --------------------------- |
+| SG-HR      | Human Resources        | Sarah Johnson, Amanda Clark |
+| SG-IT      | Information Technology | Michael Brown, James Miller |
+| SG-Finance | Finance                | Jessica Davis, Robert Lewis |
+| SG-Sales   | Sales                  | David Wilson, Emily Taylor  |
 
 ## Implementation Steps
 
@@ -52,12 +52,12 @@ The following security groups are planned for this lab:
 
 After implementation, document the following:
 
-- [ ] Created SG-HR.
-- [ ] Created SG-IT.
-- [ ] Created SG-Finance.
-- [ ] Created SG-Sales.
-- [ ] Verified all eight user assignments.
-- [ ] Captured screenshots of the completed groups.
+- [x] Created SG-HR.
+- [x] Created SG-IT.
+- [x] Created SG-Finance.
+- [x] Created SG-Sales.
+- [x] Verified all eight user assignments.
+- [x] Captured screenshots of the completed groups.
 
 ## IAM Concepts Demonstrated
 
