@@ -64,7 +64,7 @@ The lab follows a simplified enterprise identity management structure:
 |---|---|---|
 | 01 | Azure and Entra ID environment setup | Completed |
 | 02 | Bulk user provisioning using CSV | Completed |
-| 03 | Security group management | Planned |
+| 03 | Security group management | Completed |
 | 04 | Role-Based Access Control (RBAC) | Planned |
 | 05 | Multifactor Authentication (MFA) | Planned |
 | 06 | Conditional Access policy design | Planned |
