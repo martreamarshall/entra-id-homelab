@@ -101,3 +101,60 @@ These exercises demonstrated how an IAM Analyst provisions new employee accounts
 The Joiner process establishes initial access, while the Mover process ensures that existing access is updated to reflect an employee's new responsibilities.
 
 The next phase will demonstrate the Leaver process, including account disablement and access removal.
+
+
+## 3. Leaver Process: Employee Offboarding
+
+Simulated employee offboarding for Emily Taylor.
+
+### Employee Information
+
+| Attribute | Value |
+|---|---|
+| Name | Emily Taylor |
+| Department | Sales |
+| Security Group | SG-Sales |
+| Account Status Before | Enabled |
+| Account Status After | Disabled |
+
+### Tasks Completed
+
+- [x] Located the departing employee's account.
+- [x] Disabled the employee account.
+- [x] Removed SG-Sales group membership.
+- [x] Verified the account was disabled.
+- [x] Confirmed the account remained in Entra ID.
+
+### IAM Concepts Demonstrated
+
+**Account Deprovisioning:** Disabling an employee account when employment ends.
+
+**Access Revocation:** Removing security group memberships to clean up assigned access.
+
+**Account Retention:** Preserving the disabled account for potential auditing and organizational recordkeeping, subject to retention policies.
+
+### Security Considerations
+
+- Disable departing employees' accounts promptly.
+- Revoke assigned access and review other access paths.
+- Review active sessions, application assignments, and privileged permissions as part of a complete offboarding process.
+- Preserve account records according to organizational retention requirements.
+- Document offboarding activities for auditing.
+
+## 4. Final Identity Lifecycle Summary
+
+Successfully demonstrated all three stages of the Joiner-Mover-Leaver process.
+
+| Lifecycle Stage | Employee | Actions |
+|---|---|---|
+| Joiner | Olivia Martinez | Created account, configured attributes, assigned HR group |
+| Mover | David Wilson | Updated department, removed Sales group, assigned Finance group |
+| Leaver | Emily Taylor | Disabled account, removed Sales group membership |
+
+## Lessons Learned
+
+This project demonstrated how IAM Analysts manage user identities throughout the employee lifecycle.
+
+The Joiner process establishes initial access, the Mover process updates access when responsibilities change, and the Leaver process removes access when employment ends.
+
+These processes help organizations maintain appropriate access, reduce unnecessary permissions, and support security and compliance requirements.
